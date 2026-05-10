@@ -1,0 +1,18 @@
+{
+    "name": "nodered-owasys4-demo-full",
+    "description": "Demo con múltiples aplicaciones del owasys con varias interfaces",
+    "version": "0.0.1",
+    "dependencies": {
+        "node-red-contrib-buffer-parser": "3.2.2",
+        "node-red-contrib-modbus": "5.30.0",
+        "node-red-contrib-socketcan": "1.2.9",
+        "node-red-node-serialport": "2.0.2",
+        "node-red-node-mysql": "2.0.0"
+    },
+    "node-red": {
+        "settings": {
+            "flowFile": "flows.json",
+            "credentialsFile": "flows_cred.json"
+        }
+    }
+}
